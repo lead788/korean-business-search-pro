@@ -1,6 +1,6 @@
 {
   "name": "korean-business-search-pro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "조건으로 사업자를 찾고, 재무·벤처·입찰 참여 기업과 시장 통계까지 조회하는 Node.js 라이브러리 | Search Korean businesses and read market statistics, financial, venture and procurement company lists.",
   "keywords": [
     "korean",
