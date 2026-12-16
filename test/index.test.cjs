@@ -24,7 +24,7 @@ test("searchBusinessPro 은(는) 인증 헤더와 경로로 호출한다", async
 		const result = await lib.searchBusinessPro({}, { apiKey: "KEY", baseUrl: s.base });
 		assert.strictEqual(result.api.success, true);
 		assert.strictEqual(s.seen[0].method, "POST");
-		assert.strictEqual(s.seen[0].url, "/rest/biz_search_pro");
+		assert.strictEqual(s.seen[0].url, "/rest/biz_search");
 		assert.strictEqual(s.seen[0].auth, "Bearer KEY");
 		assert.deepStrictEqual(s.seen[0].body, {});
 	} finally { s.server.close(); }

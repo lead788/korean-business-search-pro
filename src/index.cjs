@@ -3,7 +3,7 @@
 const { ApickError, request, pollUntilDone } = require('./client.cjs');
 
 const OPS = {
-	searchBusinessPro: { path: "/rest/biz_search_pro", method: "POST" },
+	searchBusinessPro: { path: "/rest/biz_search", method: "POST" },
 	getBusinessStats: { path: "/rest/biz_search_stats", method: "POST" },
 	searchFinanceCompanies: { path: "/rest/biz_search_finance", method: "POST" },
 	searchVentureCompanies: { path: "/rest/biz_search_venture", method: "POST" },

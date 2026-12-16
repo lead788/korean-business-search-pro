@@ -1,6 +1,6 @@
 {
   "name": "korean-business-search-pro",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "조건으로 사업자를 찾고, 재무·벤처·입찰 참여 기업과 시장 통계까지 조회하는 Node.js 라이브러리 | Search Korean businesses and read market statistics, financial, venture and procurement company lists. | searchBusinessPro(), getBusinessStats(), searchFinanceCompanies(), searchVentureCompanies() +1 | APICK REST API client",
   "keywords": [
     "korean",
@@ -19,7 +19,7 @@
   ],
   "license": "MIT",
   "author": "APICK (https://apick.app)",
-  "homepage": "https://apick.app/dev_guide/biz_search_pro?utm_source=npm&utm_medium=lib&utm_campaign=korean-business-search-pro",
+  "homepage": "https://apick.app/dev_guide/biz_search?utm_source=npm&utm_medium=lib&utm_campaign=korean-business-search-pro",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/lead788/korean-business-search-pro.git"
